@@ -1,7 +1,7 @@
 ## Ergebnisse Woche 1
 
-- cycle start: April 24, 2016, 7:55 p.m.
-- cycle end: May 1, 2016, 6:20 p.m.
+- cycle start: April 24, 2016, 7:55 p.m. CEST
+- cycle end: May 1, 2016, 6:20 p.m. CEST
 
 - in der Woche wurde keine frische Luft zugeführt
 - die Kresse war verschimmelt. genauer, Kresse im Green-House war verschimmelt, wo die LED nicht bestrahlte. Die Vergleichskressen waren beide großflächiger verschimmelt. Mit der einmal gewässterten Kresse mit meisten Schimmelvolumen
@@ -15,5 +15,5 @@
 
 ## Ergebnisse Woche 2
 
-- cycle start: May 1, 2016, 8:55 p.m.
+- cycle start: May 1, 2016, 8:55 p.m. CEST
 - cycle end: 

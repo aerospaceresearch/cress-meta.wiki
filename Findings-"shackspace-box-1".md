@@ -12,3 +12,8 @@
 - IKEA Samlas sind sehr gut mit Teppichmessern schneidbar! Vorsicht bei zu viel Druck, es wurde die Box eingeschnitten an einer Seite.
 - Löcher für Ventilatoren gingen am besten mit mehrfachen Einzelbohrungen im Muster mit Abstand. Danach mit groben Senkbohrer nachbohren und Rest mit Seitenschneider abschnippsen.
 - zur VOrbereitung auf Peltierelemente macht Stefan den Vorschlag das Element auf einen Metalradiator zu befestigen. Dessen freie Seite wird von Außen in die Box geschoben. Dafür braucht die Box einen weiteren Schlitz. Peltierelement bleibt aussen und Metalflöche ragt in das Gehäuse und überträgt oder zieht Wärme ab. Dabei kann auch Tauwasser wieder der Kresse zugeführt werden. Dazu brauchen wir noch Ideen.
+
+## Ergebnisse Woche 2
+
+- cycle start: May 1, 2016, 8:55 p.m.
+- cycle end: 

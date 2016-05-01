@@ -1,5 +1,8 @@
 ## Ergebnisse nach Woche 1 - ``shackspace Box 1``
 
+- cycle start: April 24, 2016, 7:55 p.m.
+- cycle end: May 1, 2016, 6:20 p.m.
+
 - in der Woche wurde keine frische Luft zugeführt
 - die Kresse war verschimmelt. genauer, Kresse im Green-House war verschimmelt, wo die LED nicht bestrahlte. Die Vergleichskressen waren beide großflächiger verschimmelt. Mit der einmal gewässterten Kresse mit meisten Schimmelvolumen
 - unter der UV-Lampe ist die Kresse schlechter gewachsen als drumherum

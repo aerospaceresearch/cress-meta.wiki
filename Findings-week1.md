@@ -1,4 +1,4 @@
-## Ergebnisse nach einer Woche für ``shackspace Box 1``
+## Ergebnisse nach einer Woche - ``shackspace Box 1``
 
 - in der Woche wurde keine frische Luft zugeführt
 - die Kresse war verschimmelt

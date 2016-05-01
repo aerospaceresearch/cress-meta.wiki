@@ -1,4 +1,4 @@
-## Ergebnisse nach Woche 1 - ``shackspace Box 1``
+## Ergebnisse Woche 1
 
 - cycle start: April 24, 2016, 7:55 p.m.
 - cycle end: May 1, 2016, 6:20 p.m.

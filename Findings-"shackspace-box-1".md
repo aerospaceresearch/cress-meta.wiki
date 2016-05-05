@@ -17,3 +17,5 @@
 
 - cycle start: May 1, 2016, 8:55 p.m. CEST
 - cycle end: 
+
+- we failed hard in second week. on 4th day there was no growth because the box was completly filled with water. we pumped as much water out of the box as possible and will now wait for future growing of the cress.

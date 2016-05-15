@@ -13,9 +13,20 @@
 - Löcher für Ventilatoren gingen am besten mit mehrfachen Einzelbohrungen im Muster mit Abstand. Danach mit groben Senkbohrer nachbohren und Rest mit Seitenschneider abschnippsen.
 - zur VOrbereitung auf Peltierelemente macht Stefan den Vorschlag das Element auf einen Metalradiator zu befestigen. Dessen freie Seite wird von Außen in die Box geschoben. Dafür braucht die Box einen weiteren Schlitz. Peltierelement bleibt aussen und Metalflöche ragt in das Gehäuse und überträgt oder zieht Wärme ab. Dabei kann auch Tauwasser wieder der Kresse zugeführt werden. Dazu brauchen wir noch Ideen.
 
-## Ergebnisse Woche 2
+## Result Week 2, Cycle 2
 
-- cycle start: May 1, 2016, 8:55 p.m. CEST
-- cycle end: 
+- cycle start: May 1, 2016, 8:55 p.m. CEST, extended +1 Week
+- cycle end: May 15, 2016, 8:55 p.m. CEST
 
 - we failed hard in second week. on 4th day there was no growth because the box was completly filled with water. we pumped as much water out of the box as possible and will now wait for future growing of the cress.
+
+### Hardware
+- water sensor was under permanent electric current. this seemed to result in some chemical reaction to cause cupper oxide to be formed. the sensor material disappeared. we replaced it. Also the area around the sensor started to have bubbles in the wool-water mix. It looked strange as it also started to rotten. Also, the Arduino connections to the sensor was fixed. The water level sensor is now connected to one digital pin and one analogue pin. The D-pin is pulled high to activate it and the A-pin is measuring. After measuring, the D-pin is pulledlow again switching of the sensor. This shall hinder the permanenent current and the chemical reaction of the cupper.
+- due to too much water inside the cress compartment, the water pump inside the cress comparment was used to pump out this water. By this, some of the cress seeds had ben pumped out into the water reservoir. Those seeds also started to grow under water. We changed this water completely, because the water started to be milky.
+- we cut some wires connecting the water pump in the reservoir to the raspberry pi. There is a connector now where the cables can be connected and disconnected during the maintenance.
+- the wires of the pump shall be put through the same holes of the water hose. This makes it possible to detach the plastic dome including the cres-compartment from the water reservoir without the need to disconnect the cable to the pump. currently, this is not possible.
+- we bought new IKEA samla boxes for the next improvements to the hardware, called Mark Two.
+
+## Result Week 4, Cycle 3
+- cycle start: May 15, 2016, 8:55 p.m. CEST
+- cycle end: 

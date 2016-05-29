@@ -40,7 +40,12 @@ while [ "x$keypress" = "x" ]; do
 
     fswebcam --no-banner --rotate 180 -r 1280x720 foo.png
     sudo pkill fbi
-    sudo fbi -a -1 --vt 1 -noverbose foo.png
+
+    SIZE=$(du -sb foo.png | awk '{ print $1 }')
+    if ((SIZE>70000)) ; then 
+        sudo fbi -a -1 --vt 1 -noverbose foo.png >/dev/null 2>&1
+        cp foo.png images/`date +"%s"`.png
+    fi
 
     sleep 0.1
     keypress="`cat -v`"

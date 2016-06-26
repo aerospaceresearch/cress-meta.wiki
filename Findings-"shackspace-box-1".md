@@ -61,9 +61,15 @@ plant:
 plant:
 - cress, only 65% grew. Growth is ok, 5cm tall. looks and smells okay. water inside the wool under the cress okay. 25% of the area was too dry, there was also no growth. no mold.
 
+- Mark 2 greenhouse was started. pump test with standard pump about 1.9kg remained in the cress bed after one week of experiment (including a hot week).
+
 ## Result Week 9, Cycle 8
 - cycle start: June 19, 2016
 - cycle end: June 26, 2016
 
 plant:
 - cress, only 40% grew. Growth is minimal, about 1/3 tall. looks dry. no mold.
+- water pump test on sunday. no water was pumped, even after a 10 seconds pump. pump was hearable, BUT the water level was to low for the water pump entry. no water was sucked in because it was not high enough for the pump to suck it inside.
+
+hardware:
+- Mark 2 greenhouse was continued in testmode. chilldown test with peltier element. (including a very hot week with peaks of 34 degC) no water pumping

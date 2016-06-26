@@ -30,3 +30,28 @@
 ## Result Week 4, Cycle 3
 - cycle start: May 15, 2016, 8:55 p.m. CEST
 - cycle end: 
+
+## Result Week 5, Cycle 4
+
+## Result Week 6, Cycle 5
+
+## Result Week 7, Cycle 6
+- cycle start: June 5, 2016
+- cycle end: June 12, 2016
+
+plant:
+- cress, only 70% grew. Growth is ok, 6cm tall. looks and smells okay. water inside the wool under the cress okay.
+
+## Result Week 8, Cycle 7
+- cycle start: June 12, 2016
+- cycle end: June 19, 2016
+
+plant:
+- cress, only 65% grew. Growth is ok, 5cm tall. looks and smells okay. water inside the wool under the cress okay. 25% of the area was too dry, there was also no growth.
+
+## Result Week 9, Cycle 8
+- cycle start: June 19, 2016
+- cycle end: June 26, 2016
+
+plant:
+- cress, only 40% grew. Growth is minimal, about 1/3 tall. looks dry.

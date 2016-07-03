@@ -73,3 +73,21 @@ plant:
 
 hardware:
 - Mark 2 greenhouse was continued in testmode. chilldown test with peltier element. (including a very hot week with peaks of 34 degC) no water pumping
+
+## Result Week 10, Cycle 9
+- cycle start: June 26, 2016
+- cycle end: July 3, 2016
+
+plant box1
+- too much water. water was 3cm high in cress bed. cress grew, but not as good as last week.
+- box 2 water reservoir was cleaned. algae "slime" was swiming inside the water. it has a yelow orange colour. the water reservoir was also cleaned from its calcium on the walls. this was due to Stuttgart's "hard" water and the reservoir wasn't cleaned for 9 circles. fully cleaned, no calcium anymore, but the walls are getting scrateches and loosing translucence.
+
+plant box2
+- too less water. the wool was really dry. some parts with cress grew. no effect of the lamp was visible.
+
+hardware:
+- no hw modifications this time.
+
+## Result Week 11, Cycle 10
+- cycle start: July 3, 2016
+- cycle end: July 10, 2016

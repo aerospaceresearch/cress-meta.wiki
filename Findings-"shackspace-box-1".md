@@ -91,3 +91,32 @@ hardware:
 ## Result Week 11, Cycle 10
 - cycle start: July 3, 2016
 - cycle end: July 10, 2016
+
+## Result Week 12, Cycle 11
+- cycle start: July 10, 2016
+- cycle end: July 20, 2016
+
+plant boxes
+- we decded to grow for 1.5 weeks and it was great growth. soooo green!
+- we went to www.spaceup.org/stuttgart
+
+## Result Week 11, Cycle 10
+- cycle start: July 20, 2016
+- cycle end: July 31, 2016
+
+plant boxes
+- also 1.5 weeks and gooood growth!
+
+## Result Week 14, BOX 1 Cycle 13, BOX2 Cycle 5
+- cycle start: July 31, 2016
+- cycle end: August 7, 2016
+
+plant box 1:
+- we killed it! smelly water. gelly like wool was swimming inside. almost no cress grew.
+- algae at the water pipe on the pump and the pump.
+
+plant box 2
+- we killed it even harder! smelly water. about 600g water filled the full grow bed. almost no growth. it started to grew, but it was flooded
+
+test box "foggy hat"
+- we started a boxto check how much water can be vaporized with a "ultrasonic fog machine". only a small glass with 20g of cress was incuded. wewant to see how much water can be filled into the water glass inside the box by just vapor.

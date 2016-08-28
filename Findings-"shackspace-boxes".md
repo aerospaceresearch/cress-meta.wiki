@@ -120,3 +120,33 @@ plant box 2
 
 test box "foggy hat"
 - we started a boxto check how much water can be vaporized with a "ultrasonic fog machine". only a small glass with 20g of cress was incuded. wewant to see how much water can be filled into the water glass inside the box by just vapor.
+
+## Result Week 15, BOX 1 Cycle 14, BOX2 Cycle 6
+
+- cycle start: August 7, 2016
+- cycle end: August 17, 2016
+
+plant box 1:
+- really good results. very good cress grew.
+- first time we used water regulation based on watermark sensor with threshold of 610
+
+plant box 2
+- really good results. very good cress grew.
+- first time we used water regulation based on watermark sensor with threshold of 610
+
+## Result Week 16, BOX 1 Cycle 15, BOX2 Cycle 7
+
+- cycle start: August 17, 2016
+- cycle end: August 28, 2016
+
+plant box 1:
+- good results. but less cress than last week.
+- we used the same water regulation as last week.
+- the last days were really hot at shackspace. (35°C+)
+- at harvest day the box was dry. there no water in the cotton.
+
+plant box 2:
+- good results. but less cress than last week. the height was ok, but less dense.
+- we used the same water regulation as last week.
+- the last days were really hot at shackspace. (35°C+)
+- the box had some water at harvest day. seems like the normal amount when regulation worked.

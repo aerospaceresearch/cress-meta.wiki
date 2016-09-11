@@ -157,10 +157,10 @@ plant box 2:
 - cycle end: September 04, 2016
 
 plant box 1:
-FIXME
+- FIXME
 
 plant box 2:
-FIXME
+- FIXME
 
 ## Result Week 18, BOX 1 Cycle 17, BOX2 Cycle 9
 
@@ -168,11 +168,11 @@ FIXME
 - cycle end: September 11, 2016
 
 plant box 1:
-we used medicated cotton (wool) this week.
-this cotton wool doesn't absorb water as the cotton wool we used before.
+- we used medicated cotton (wool) this week.
+  this cotton wool doesn't absorb water as the cotton wool we used before.
 
 plant box 2:
-same cotton wool as in box 1
+- same cotton wool as in box 1
 
 
 ## Result Week 19, BOX 1 Cycle 18, BOX2 Cycle 10
@@ -181,9 +181,9 @@ same cotton wool as in box 1
 - cycle end: September 18, 2016
 
 plant box 1:
-we used the medicated cotton wool again, but bathed it in water before applying into the box.
+- we used the medicated cotton wool again, but bathed it in water before applying into the box.
 
 plant box 2:
-same cotton wool and water bath as box 1
+- same cotton wool and water bath as box 1
 
 

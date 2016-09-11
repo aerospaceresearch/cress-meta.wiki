@@ -157,10 +157,11 @@ plant box 2:
 - cycle end: September 04, 2016
 
 plant box 1:
-- FIXME
+- the cotton was dry at the week
+- a lot less than last week
 
 plant box 2:
-- FIXME
+- okish results. less than last week.
 
 ## Result Week 18, BOX 1 Cycle 17, BOX2 Cycle 9
 

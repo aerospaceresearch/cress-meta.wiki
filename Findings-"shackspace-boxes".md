@@ -150,3 +150,40 @@ plant box 2:
 - we used the same water regulation as last week.
 - the last days were really hot at shackspace. (35°C+)
 - the box had some water at harvest day. seems like the normal amount when regulation worked.
+
+## Result Week 17, BOX 1 Cycle 16, BOX2 Cycle 8
+
+- cycle start: August 28, 2016
+- cycle end: September 04, 2016
+
+plant box 1:
+FIXME
+
+plant box 2:
+FIXME
+
+## Result Week 18, BOX 1 Cycle 17, BOX2 Cycle 9
+
+- cycle start: September 04, 2016
+- cycle end: September 11, 2016
+
+plant box 1:
+we used medicated cotton (wool) this week.
+this cotton wool doesn't absorb water as the cotton wool we used before.
+
+plant box 2:
+same cotton wool as in box 1
+
+
+## Result Week 19, BOX 1 Cycle 18, BOX2 Cycle 10
+
+- cycle start: September 11, 2016
+- cycle end: September 18, 2016
+
+plant box 1:
+we used the medicated cotton wool again, but bathed it in water before applying into the box.
+
+plant box 2:
+same cotton wool and water bath as box 1
+
+

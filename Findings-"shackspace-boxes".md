@@ -183,8 +183,20 @@ plant box 2:
 
 plant box 1:
 - we used the medicated cotton wool again, but bathed it in water before applying into the box.
+- good results. the bathing helped.
 
 plant box 2:
 - same cotton wool and water bath as box 1
+- the result was really bad. the watersensor had some cress seeds on it, so it contacted even without water. as result there was no watering.
 
+## Result Week 20, BOX 1 Cycle 19, BOX2 Cycle 11
 
+- cycle start: September 18, 2016
+- cycle end: September 25, 2016
+
+plant box 1:
+- we used the medicated cotton wool again and bathed it again in water before applying into the box.
+
+plant box 2:
+- same cotton wool and water bath as box 1
+- we ran out of cress seed so we planted only 2g of cress seed instead of 9g in box1
